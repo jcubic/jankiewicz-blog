@@ -169,7 +169,12 @@
              {
                  "@type": "BlogPosting",
                  "publisher": { "@id": "https://jakub.jankiewicz.org" },
-                 "author": { "@id": "https://jakub.jankiewicz.org" },
+                 "author": {
+                     "@id": "{{ person['@id'] }}",
+                     "@type": "{{ person['@type'] }}",
+                     "name": "{{ person.name }}",
+                     "url": "{{ person.url }}"
+                 },
                  "url": "{{ site.url }}{{ page.url }}",
                  "headline": "{{ title }}",
                  "image": {

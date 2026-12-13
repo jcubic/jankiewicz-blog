@@ -85,7 +85,7 @@
                  "name": "{{ person.name }}",
                  "alternateName": "{{ person.alternateName }}",
                  "url": "{{ person.url }}",
-                 "image": "{{ person.image }}",
+                 "image": {{ person.image | jsonify }},
                  "jobTitle": "{{ person.jobTitle }}",
                  "description": "{{ ld.person.description }}",
                  "sameAs": [
@@ -156,7 +156,7 @@
                  "name": "{{ person.name }}",
                  "alternateName": "{{ person.alternateName }}",
                  "url": "{{ person.url }}",
-                 "image": "{{ person.image }}",
+                 "image": {{ person.image | jsonify }},
                  "jobTitle": "{{ person.jobTitle }}",
                  "description": "{{ ld.person.description }}",
                  "sameAs": [

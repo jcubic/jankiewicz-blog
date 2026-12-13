@@ -213,9 +213,13 @@ export default function(eleventyConfig) {
         }
         const path = this.page.outputPath;
         if (path && path.endsWith('.html')) {
-            return minify(content, {
+            const minified = await minify(content, {
                 collapseWhitespace: true
             });
+            return minified.replace(
+                /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g,
+                (match, open, json, close) => open + JSON.stringify(JSON.parse(json)) + close
+            );
         }
         return content; // no change done.
     });

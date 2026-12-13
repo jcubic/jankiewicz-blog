@@ -69,6 +69,7 @@
   <link rel="alternate" type="application/rss+xml" title="RSS Feed for Jakub T. Jankiewicz Blog"
         href="{{ site.url }}{% if lang != "en" %}/{{ lang }}{% endif %}/blog/rss.xml" />
   <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+  <meta name="author" content="{{ person.name }}" />
   {%- assign has_code = page | has_code %}
   {% if has_code -%}
   <link href="https://cdn.jsdelivr.net/npm/prismjs@1.20.0/themes/prism-okaidia.css" rel="stylesheet" />

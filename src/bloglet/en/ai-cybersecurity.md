@@ -6,4 +6,4 @@ author: jcubic
 tags: bloglet_en
 ---
 
-Great TED talk by [Mikko Hypponen](https://en.wikipedia.org/wiki/Mikko_Hyppönen).
+Great TED talk by [Mikko Hyppönen](https://en.wikipedia.org/wiki/Mikko_Hyppönen).
